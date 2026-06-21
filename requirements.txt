@@ -1,0 +1,31 @@
+# ── Web framework ─────────────────────────────────────────────────────────────
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+python-multipart>=0.0.9
+httpx>=0.27.0
+
+# ── Frontend ──────────────────────────────────────────────────────────────────
+streamlit>=1.35.0
+
+# ── LangChain + LangGraph ─────────────────────────────────────────────────────
+langchain>=0.2.6
+langchain-community>=0.2.6
+langgraph>=0.1.19
+
+# ── LLM (Ollama) + Embeddings (HuggingFace) ──────────────────────────────────
+sentence-transformers>=3.0.0
+
+# ── Vector store ──────────────────────────────────────────────────────────────
+chromadb>=0.5.3
+
+# ── PDF extraction + generation ───────────────────────────────────────────────
+pypdf>=4.2.0
+reportlab>=4.2.0
+
+# ── Data handling ─────────────────────────────────────────────────────────────
+pandas>=2.2.0
+
+# ── Utilities ─────────────────────────────────────────────────────────────────
+python-dotenv>=1.0.0
+pydantic>=2.7.0
+requests>=2.32.0

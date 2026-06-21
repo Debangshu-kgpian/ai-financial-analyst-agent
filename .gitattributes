@@ -1,0 +1,7 @@
+# Text files — normalise line endings to LF in the repo
+* text=auto
+
+# Explicitly binary — never touch line endings
+*.pdf binary
+*.db  binary
+*.pkl binary
